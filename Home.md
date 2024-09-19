@@ -2,4 +2,4 @@ Kiya prompt is a prompt management system, implemented by **NodeJS, Express** an
 
 you can add, edit, mark and delete prompts in this webapp.
 
-This wiki introduces the backend endpoints to you and provides a tour to the the apps frontend
+This wiki introduces overall architecture of the app
